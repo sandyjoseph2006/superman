@@ -1,4 +1,2 @@
 numpy
 pandas
-def func(x):
-    print(x)

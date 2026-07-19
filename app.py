@@ -1,3 +1,3 @@
 import numpy as np
-def func(x=10):
+def func(x=200):
     print(x)
